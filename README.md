@@ -14,3 +14,5 @@ This repository contains my AI Portfolio Capstone project for learning AI-assist
 - Build a professional GitHub portfolio
 - Follow Conventional Commits
 - Create a complete capstone project
+## Status
+Project setup completed successfully.
