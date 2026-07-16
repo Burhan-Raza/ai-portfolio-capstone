@@ -16,3 +16,9 @@ This repository contains my AI Portfolio Capstone project for learning AI-assist
 - Create a complete capstone project
 ## Status
 Project setup completed successfully.
+## Installation
+
+1. Clone the repository.
+2. Install Node.js.
+3. Open the project in VS Code.
+4. Use Claude Code for AI-assisted development.
