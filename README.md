@@ -20,3 +20,14 @@ npm run dev
 ```bash
 npm run build
 ```
+
+## Deploy to GitHub Pages
+1. Ensure the repository is pushed to GitHub.
+2. Run:
+```bash
+npm run deploy
+```
+3. Open the GitHub repository settings, go to Pages, and select the `gh-pages` branch as the source.
+
+Your site will be available at:
+https://burhan-raza.github.io/ai-portfolio-capstone/
