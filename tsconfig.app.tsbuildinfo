@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/components/settingsform.test.tsx","./src/components/settingsform.tsx","./src/test/setup.ts"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/app.test.tsx","./src/components/layout.tsx","./src/components/loadingstate.tsx","./src/contexts/storecontext.tsx","./src/data/movies.ts","./src/pages/cartpage.tsx","./src/pages/favoritespage.tsx","./src/pages/homepage.tsx","./src/pages/moviespage.tsx","./src/pages/notfoundpage.tsx","./src/test/setup.ts"],"version":"5.9.3"}

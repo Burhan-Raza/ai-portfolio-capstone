@@ -1,19 +1,32 @@
-import SettingsForm from './components/SettingsForm';
+import { createHashRouter, RouterProvider } from 'react-router-dom';
+import Layout from './components/Layout';
+import { StoreProvider } from './contexts/StoreContext';
+import CartPage from './pages/CartPage';
+import FavoritesPage from './pages/FavoritesPage';
+import HomePage from './pages/HomePage';
+import MoviesPage from './pages/MoviesPage';
+import NotFoundPage from './pages/NotFoundPage';
 
 function App() {
+  const router = createHashRouter([
+    {
+      path: '/',
+      element: <Layout />,
+      errorElement: <NotFoundPage />,
+      children: [
+        { index: true, element: <HomePage /> },
+        { path: 'movies', element: <MoviesPage /> },
+        { path: 'favorites', element: <FavoritesPage /> },
+        { path: 'cart', element: <CartPage /> },
+        { path: '*', element: <NotFoundPage /> },
+      ],
+    },
+  ]);
+
   return (
-    <main className="page-shell">
-      <section className="card" aria-labelledby="settings-title">
-        <header className="card-header">
-          <p className="eyebrow">Portfolio Settings</p>
-          <h1 id="settings-title">Manage your profile details</h1>
-          <p className="card-description">
-            Keep your public portfolio information accurate and easy to find.
-          </p>
-        </header>
-        <SettingsForm />
-      </section>
-    </main>
+    <StoreProvider>
+      <RouterProvider router={router} />
+    </StoreProvider>
   );
 }
 
